@@ -1,0 +1,1330 @@
+19:43:21.269 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:14)oggger - *****  Starting TC001_AccountRegistrationTest  *****
+19:43:21.330 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:16)oggger - Clicked on MyAccount link
+19:43:21.563 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:18)oggger - Clicked on Register link
+19:43:22.097 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:23)oggger - Providing customer details
+19:43:26.140 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:35)oggger - Validating expected messgae
+19:43:26.329 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:45)oggger - *****  Ending TC001_AccountRegistrationTest  *****
+19:45:04.897 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:14)oggger - *****  Starting TC001_AccountRegistrationTest  *****
+19:45:04.924 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:16)oggger - Clicked on MyAccount link
+19:45:05.159 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:18)oggger - Clicked on Register link
+19:45:07.082 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:23)oggger - Providing customer details
+19:45:13.967 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:35)oggger - Validating expected messgae
+19:45:14.101 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:45)oggger - *****  Ending TC001_AccountRegistrationTest  *****
+19:46:19.235 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:14)oggger - *****  Starting TC001_AccountRegistrationTest  *****
+19:46:19.265 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:16)oggger - Clicked on MyAccount link
+19:46:19.593 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:18)oggger - Clicked on Register link
+19:46:20.325 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:23)oggger - Providing customer details
+19:46:22.454 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:35)oggger - Validating expected messgae
+20:00:35.307 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+20:00:35.330 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+20:00:35.499 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+20:00:36.110 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+20:00:37.727 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected messgae
+20:09:02.468 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+20:09:02.536 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+20:09:02.592 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Failed...
+org.openqa.selenium.InvalidSelectorException: invalid selector: Unable to locate an element with the xpath expression //a[@title='My  because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//a[@title='My ' is not a valid XPath expression.
+  (Session info: chrome=149.0.7827.55)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b3eb2742bd11f59ba087e1e1c91a32fa, findElement {using=xpath, value=//a[@title='My }]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.55, chrome: {chromedriverVersion: 149.0.7827.55 (3188f8a607ae..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51752}, goog:processID: 14612, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51752/devtoo..., se:cdpVersion: 149.0.7827.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b3eb2742bd11f59ba087e1e1c91a32fa
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:224)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:421)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:415)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy29.click(Unknown Source)
+	at pageObjects.HomePage.clickMyAccount(HomePage.java:18)
+	at testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:17)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+20:09:02.598 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs...
+20:12:15.757 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+20:12:15.835 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+20:12:15.887 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Failed...
+20:12:15.887 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+20:14:33.425 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+20:14:33.455 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+20:14:33.601 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+20:14:34.080 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+20:14:37.247 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+20:22:19.750 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+20:22:19.770 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+20:22:19.894 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+20:22:20.575 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+20:22:23.379 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+20:22:23.502 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Failed...
+20:22:23.502 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug Logs...
+20:51:37.073 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+20:51:37.137 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+20:51:37.380 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+20:51:37.892 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+20:51:41.588 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+20:51:41.764 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+20:52:23.349 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+20:52:23.383 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+20:52:23.616 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+20:52:24.183 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+20:52:27.274 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+20:52:27.357 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+20:54:09.724 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+20:54:09.765 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+20:54:09.836 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+20:54:09.839 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+20:54:10.011 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+20:54:10.098 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+20:54:10.553 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+20:54:10.715 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+20:54:14.588 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+20:54:14.654 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+20:54:14.686 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+20:54:14.804 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+21:12:07.934 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+21:12:08.018 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+21:12:08.186 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+21:12:08.751 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+21:12:12.037 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+21:12:12.091 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+15:17:54.807 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+15:17:54.836 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+15:17:54.990 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+15:17:55.265 [main] INFO  testCases.TC002_LoginTest - Providing login details
+15:18:05.608 [main] ERROR testCases.TC002_LoginTest - TestCase Execution Failed: no such element: Unable to locate element: {"method":"xpath","selector":"pageObjects.MyAccountPage"}
+  (Session info: chrome=149.0.7827.114)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ad36c2b1a739438308de77ccbeec5954, findElement {using=xpath, value=pageObjects.MyAccountPage}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.114, chrome: {chromedriverVersion: 149.0.7827.115 (daf70f9ddee..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51590}, goog:processID: 15604, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51590/devtoo..., se:cdpVersion: 149.0.7827.114, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ad36c2b1a739438308de77ccbeec5954
+15:19:28.413 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+15:19:28.440 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+15:19:28.570 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+15:19:28.871 [main] INFO  testCases.TC002_LoginTest - Providing login details
+15:19:39.208 [main] ERROR testCases.TC002_LoginTest - TestCase Execution Failed: no such element: Unable to locate element: {"method":"xpath","selector":"pageObjects.MyAccountPage"}
+  (Session info: chrome=149.0.7827.114)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e58911bfbdc415e52c9f36e4df42e22c, findElement {using=xpath, value=pageObjects.MyAccountPage}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.114, chrome: {chromedriverVersion: 149.0.7827.115 (daf70f9ddee..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52334}, goog:processID: 13800, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52334/devtoo..., se:cdpVersion: 149.0.7827.114, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e58911bfbdc415e52c9f36e4df42e22c
+15:22:41.386 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+15:22:41.409 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+15:22:41.529 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+15:22:41.802 [main] INFO  testCases.TC002_LoginTest - Providing login details
+15:22:42.148 [main] ERROR testCases.TC002_LoginTest - Expected text: My Account
+15:22:42.154 [main] ERROR testCases.TC002_LoginTest - Actual text: Account Login
+15:22:42.162 [main] DEBUG testCases.TC002_LoginTest - Current page url: https://tutorialsninja.com/demo/index.php?route=account/login
+15:22:42.169 [main] DEBUG testCases.TC002_LoginTest - Current Title: Account Login
+15:26:07.825 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+15:26:07.847 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+15:26:07.982 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+15:26:08.279 [main] INFO  testCases.TC002_LoginTest - Providing login details
+15:26:08.577 [main] ERROR testCases.TC002_LoginTest - Expected text: My Account
+15:26:08.585 [main] ERROR testCases.TC002_LoginTest - Actual text: Account Login
+15:26:08.593 [main] DEBUG testCases.TC002_LoginTest - Current page url: https://tutorialsninja.com/demo/index.php?route=account/login
+15:26:08.600 [main] DEBUG testCases.TC002_LoginTest - Current Title: Account Login
+15:30:37.586 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+15:30:37.608 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+15:30:37.753 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+15:30:38.702 [main] INFO  testCases.TC002_LoginTest - Providing login details
+15:30:42.364 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+16:28:40.806 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\GAUTAM\AppData\Local\Temp\testng-eclipse-26766680\testng-customsuite.xml"
+16:28:41.089 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+16:28:41.095 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+16:28:41.098 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:28:41.098 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:28:41.099 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:28:41.099 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:28:41.100 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:28:41.100 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:28:41.109 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+16:28:41.119 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 10 ms.
+16:28:41.121 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:28:41.122 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:28:41.123 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:28:41.123 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:28:41.123 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:28:41.124 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:28:41.126 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:28:41.126 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:28:41.126 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:28:41.126 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:28:41.131 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:28:41.131 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:28:41.131 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:28:41.131 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:28:41.133 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+16:28:41.133 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:28:41.135 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:28:41.136 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:28:41.136 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:28:41.136 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:28:41.145 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\GAUTAM\AppData\Local\Temp\testng-eclipse-26766680\testng-customsuite.xml
+
+16:28:41.167 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.
+16:28:41.431 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@5286c33a: 71 ms
+16:28:41.449 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@4bd1f8dd: 18 ms
+16:28:41.486 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@62f68dff: 36 ms
+16:28:41.505 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@11981797: 18 ms
+16:28:41.519 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@a4ca3f6: 14 ms
+16:28:41.520 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@72ea6193: 0 ms
+16:29:03.397 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+16:29:34.182 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+16:29:34.525 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\master.xml
+
+16:29:39.207 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+16:29:39.232 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+16:29:39.398 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+16:29:39.701 [main] INFO  testCases.TC002_LoginTest - Providing login details
+16:29:41.054 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+16:29:41.058 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+16:30:20.253 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+16:30:20.594 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\master.xml
+
+16:30:24.111 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+16:30:24.132 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+16:30:24.317 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+16:30:24.780 [main] INFO  testCases.TC002_LoginTest - Providing login details
+16:30:28.325 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+16:30:28.329 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+18:07:45.417 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+18:07:45.701 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\master.xml
+
+18:08:54.204 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+18:08:54.482 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\master.xml
+
+20:20:39.362 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+20:20:39.882 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\master.xml
+
+20:20:46.036 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:46.039 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:46.042 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:46.923 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:46.925 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:46.928 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:46.974 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:46.976 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:46.978 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:47.073 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:47.075 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:47.077 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:47.106 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:47.107 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:47.108 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:47.133 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:47.134 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:47.135 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:47.157 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:47.158 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:47.159 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:47.209 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:47.210 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:47.211 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:47.238 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:47.238 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:47.239 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:47.261 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:47.261 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:47.262 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:47.280 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:47.281 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:47.282 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:47.332 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:47.332 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:47.333 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:47.350 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:47.351 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:47.351 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:47.371 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:47.371 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:47.372 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:47.389 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:47.389 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:47.390 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:47.455 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:47.470 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:47.474 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:47.499 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:20:47.499 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:20:47.500 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:20:47.554 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:20:47.581 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:20:47.712 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:20:48.264 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:21:00.263 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:21:00.270 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:21:00.270 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:21:00.365 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:21:01.114 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:21:05.649 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:21:05.715 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:21:05.737 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:21:06.885 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:21:08.579 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:21:20.416 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:21:20.424 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:21:20.425 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:21:20.652 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:21:21.060 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:21:32.592 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:21:32.600 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:21:32.601 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:21:32.776 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:21:33.111 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:21:44.594 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:23:40.452 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+20:23:40.733 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\master.xml
+
+20:23:43.812 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:43.815 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:43.817 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.529 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:44.531 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:44.534 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.576 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:44.578 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:44.579 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.623 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:44.624 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:44.625 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.657 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:44.658 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:44.659 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.685 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:44.686 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:44.687 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.712 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:44.713 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:44.714 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.736 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:44.736 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:44.737 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.758 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:44.759 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:44.761 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.782 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:44.783 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:44.784 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.806 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:44.807 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:44.808 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.827 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:44.827 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:44.828 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.851 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:44.852 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:44.853 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.872 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:44.873 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:44.873 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.894 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:44.895 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:44.896 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.919 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:44.920 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:44.921 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.940 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:23:44.940 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:23:44.941 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:23:44.976 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:23:44.998 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:23:45.122 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:23:45.466 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:23:57.187 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:23:57.199 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:23:57.200 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:23:57.424 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:23:57.754 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:23:59.928 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:23:59.938 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:23:59.939 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:24:00.105 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:24:00.397 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:24:12.410 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:24:12.418 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:24:12.419 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:24:12.508 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:24:12.867 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:24:24.443 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:24:24.451 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:24:24.452 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:24:24.706 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:24:25.231 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:24:27.267 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:31:03.932 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+20:31:04.337 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\master.xml
+
+20:31:09.164 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:09.168 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:09.171 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:09.972 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:09.974 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:09.976 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:10.023 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:10.025 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:10.026 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:10.100 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:10.102 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:10.103 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:10.143 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:10.144 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:10.146 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:10.190 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:10.191 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:10.192 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:10.252 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:10.253 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:10.254 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:10.302 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:10.304 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:10.305 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:10.332 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:10.333 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:10.333 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:10.355 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:10.356 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:10.357 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:10.380 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:10.381 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:10.381 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:10.424 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:10.424 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:10.425 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:10.466 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:10.467 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:10.468 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:10.493 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:10.493 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:10.494 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:10.519 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:10.520 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:10.521 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:10.545 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:10.546 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:10.547 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:10.597 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:31:10.599 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:31:10.600 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:31:10.646 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:31:10.663 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:31:10.900 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:31:11.703 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:31:24.106 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:31:24.112 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:31:24.113 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:31:24.235 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:31:24.535 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:31:26.822 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:31:26.832 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:31:26.834 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:31:27.147 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:31:27.500 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:31:29.667 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:31:29.682 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:31:29.683 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:31:29.863 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:31:30.213 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:31:42.062 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:31:42.065 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:31:42.066 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:31:42.164 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:31:43.639 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:31:46.071 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:51:24.282 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grouping.xml"
+20:52:11.158 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grouping.xml"
+20:52:11.564 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grouping.xml
+
+20:52:15.904 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:52:15.945 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:52:16.166 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:52:16.759 [main] INFO  testCases.TC002_LoginTest - Providing login details
+20:52:18.589 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+20:52:19.233 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:52:36.397 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grouping.xml"
+20:52:36.867 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grouping.xml
+
+20:52:40.734 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+20:52:40.760 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+20:52:40.965 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+20:52:41.436 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+20:52:44.190 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+20:52:44.296 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+20:52:47.164 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:52:47.166 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:52:47.415 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:52:47.788 [main] INFO  testCases.TC002_LoginTest - Providing login details
+20:52:49.354 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+20:52:50.112 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+18:06:05.102 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grouping.xml"
+18:06:05.566 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grouping.xml
+
+18:06:10.498 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+18:06:10.527 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+18:06:10.704 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+18:06:11.259 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+18:06:14.975 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+18:06:15.030 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+18:06:17.912 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+18:06:17.913 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+18:06:18.106 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+18:06:18.489 [main] INFO  testCases.TC002_LoginTest - Providing login details
+18:06:20.336 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+18:06:20.871 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+18:09:41.484 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grouping.xml"
+18:09:41.789 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grouping.xml
+
+18:09:44.833 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+18:09:44.854 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+18:09:44.977 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+18:09:45.387 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+18:09:47.412 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+18:09:47.471 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+18:09:49.901 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+18:09:49.901 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+18:09:50.017 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+18:09:50.321 [main] INFO  testCases.TC002_LoginTest - Providing login details
+18:09:51.791 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+18:09:52.212 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+18:15:24.261 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grouping.xml"
+18:15:24.567 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grouping.xml
+
+18:15:27.631 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+18:15:27.651 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+18:15:27.771 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+18:15:28.206 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+18:15:31.529 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+18:15:31.579 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+18:15:33.708 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+18:15:33.709 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+18:15:33.841 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+18:15:34.178 [main] INFO  testCases.TC002_LoginTest - Providing login details
+18:15:35.811 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+18:15:36.216 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+18:16:25.492 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grouping.xml"
+18:16:25.806 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grouping.xml
+
+18:16:28.548 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+18:16:28.579 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+18:16:28.762 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+18:16:29.161 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+18:16:31.680 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+18:16:31.731 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+18:16:34.125 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+18:16:34.126 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+18:16:34.261 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+18:16:34.743 [main] INFO  testCases.TC002_LoginTest - Providing login details
+18:16:37.410 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+18:16:37.850 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+18:17:55.505 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grouping.xml"
+18:17:55.812 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grouping.xml
+
+18:17:58.624 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+18:17:58.646 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+18:17:58.796 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+18:17:59.259 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+18:18:02.431 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+18:18:02.482 [main] ERROR testCases.TC001_AccountRegistrationTest - Expected: Your Account Has Been Created!
+18:18:02.482 [main] ERROR testCases.TC001_AccountRegistrationTest - Actual: Your Account Has Been Created!
+18:18:02.490 [main] DEBUG testCases.TC001_AccountRegistrationTest - Current URL: https://tutorialsninja.com/demo/index.php?route=account/success
+18:18:02.496 [main] DEBUG testCases.TC001_AccountRegistrationTest - Page Title: Your Account Has Been Created!
+18:18:02.504 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+18:18:05.032 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+18:18:05.032 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+18:18:05.165 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+18:18:05.500 [main] INFO  testCases.TC002_LoginTest - Providing login details
+18:18:07.504 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+18:18:07.978 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+18:20:32.082 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grouping.xml"
+18:20:32.381 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grouping.xml
+
+18:20:35.434 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+18:20:35.451 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+18:20:35.567 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+18:20:36.070 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+18:20:38.097 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+18:20:38.148 [main] ERROR testCases.TC001_AccountRegistrationTest - Expected: Your Account Has Been Created!
+18:20:38.148 [main] ERROR testCases.TC001_AccountRegistrationTest - Actual: Your Account Has Been Created!
+18:20:38.155 [main] DEBUG testCases.TC001_AccountRegistrationTest - Current URL: https://tutorialsninja.com/demo/index.php?route=account/success
+18:20:38.163 [main] DEBUG testCases.TC001_AccountRegistrationTest - Page Title: Your Account Has Been Created!
+18:20:38.170 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+18:20:40.432 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+18:20:40.433 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+18:20:40.559 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+18:20:40.869 [main] INFO  testCases.TC002_LoginTest - Providing login details
+18:20:42.184 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+18:20:42.604 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+18:29:37.950 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grouping.xml"
+18:29:38.257 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grouping.xml
+
+18:29:41.227 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+18:29:41.247 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+18:29:41.371 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+18:29:41.776 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+18:29:44.496 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+18:29:44.554 [main] ERROR testCases.TC001_AccountRegistrationTest - Expected: Your Account Has Been Created!
+18:29:44.554 [main] ERROR testCases.TC001_AccountRegistrationTest - Actual: Your Account Has Been Created!
+18:29:44.562 [main] DEBUG testCases.TC001_AccountRegistrationTest - Current URL: https://tutorialsninja.com/demo/index.php?route=account/success
+18:29:44.569 [main] DEBUG testCases.TC001_AccountRegistrationTest - Page Title: Your Account Has Been Created!
+18:29:44.577 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+18:29:46.798 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+18:29:46.799 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+18:29:47.006 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+18:29:47.316 [main] INFO  testCases.TC002_LoginTest - Providing login details
+18:29:48.625 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+18:29:49.029 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+18:34:07.231 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grouping.xml"
+18:34:07.567 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grouping.xml
+
+18:34:11.077 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+18:34:11.099 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+18:34:11.261 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+18:34:11.913 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+18:34:15.212 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+18:34:15.304 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+18:34:18.062 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+18:34:18.062 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+18:34:18.216 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+18:34:18.607 [main] INFO  testCases.TC002_LoginTest - Providing login details
+18:34:20.383 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+18:34:20.962 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+18:40:49.066 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\test-output\testng-failed.xml"
+18:40:49.406 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\test-output\testng-failed.xml
+
+18:40:53.126 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+18:40:53.166 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+18:40:53.379 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+18:40:54.068 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+18:40:56.606 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+18:40:56.660 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+20:18:38.312 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+20:18:38.831 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\master.xml
+
+20:18:44.104 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:44.110 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:44.114 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:44.828 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:44.829 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:44.832 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:44.861 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:44.862 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:44.864 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:44.922 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:44.923 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:44.924 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:44.951 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:44.952 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:44.953 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:44.975 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:44.976 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:44.976 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:44.999 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:45.000 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:45.001 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:45.020 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:45.021 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:45.022 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:45.075 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:45.076 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:45.078 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:45.096 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:45.096 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:45.097 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:45.119 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:45.120 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:45.121 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:45.138 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:45.139 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:45.140 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:45.160 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:45.161 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:45.162 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:45.178 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:45.179 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:45.180 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:45.198 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:45.199 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:45.200 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:45.217 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:45.218 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:45.219 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:45.268 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:18:45.269 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:18:45.270 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:18:45.307 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:18:45.329 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:18:45.504 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:18:45.996 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:18:57.466 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:18:57.504 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:18:57.505 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:18:57.618 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:18:58.019 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:19:00.814 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:19:00.823 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:19:00.829 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:19:00.937 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:19:11.128 [main] ERROR testCases.TC003_LoginDDT - Test Execution Failed: org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: chrome=149.0.7827.114)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [203c334f6306d3a3f6e5312578c7c262, clickElement {id=f.37E8CEB71BED4D026997C2D0A4EC3E57.d.1D839BFB6519A73AD6B0215170F67008.e.2827}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.114, chrome: {chromedriverVersion: 149.0.7827.115 (daf70f9ddee..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51447}, goog:processID: 10632, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.0.117:4444/ses..., se:cdpVersion: 149.0.7827.114, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on Windows 11 (203c334f6306d3a3f6e5312578c7c262)] -> xpath: //a[normalize-space()='Login']]
+Session ID: 203c334f6306d3a3f6e5312578c7c262
+20:19:11.129 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:19:11.261 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:19:11.261 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:19:11.339 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:19:11.662 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:19:23.267 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:19:23.269 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC002_LoginTest ***
+20:19:23.270 [main] INFO  testCases.TC003_LoginDDT - Clicking My Accunt
+20:19:23.370 [main] INFO  testCases.TC003_LoginDDT - Clicking Login Link
+20:19:23.657 [main] INFO  testCases.TC003_LoginDDT - Providing login details
+20:19:25.663 [main] INFO  testCases.TC003_LoginDDT - ***Ending TC002_LoginTest***
+20:21:19.157 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+20:22:08.102 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+20:22:50.234 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+20:22:50.630 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\master.xml
+
+20:22:54.791 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+20:22:54.809 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+20:22:55.067 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+20:22:55.974 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+20:23:00.045 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+20:23:00.136 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+20:23:03.287 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:23:03.288 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:23:03.495 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:23:03.924 [main] INFO  testCases.TC002_LoginTest - Providing login details
+20:23:06.720 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+20:23:07.228 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:24:07.957 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\crossbrowsertesting.xml"
+20:24:08.332 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\crossbrowsertesting.xml
+
+20:24:12.631 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+20:24:12.654 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+20:24:12.831 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+20:24:13.744 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+20:24:16.516 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+20:24:16.804 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+20:24:21.948 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:24:21.949 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:24:21.949 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:24:21.949 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:24:22.214 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:24:22.405 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:24:32.560 [TestNG-tests-2] ERROR testCases.TC002_LoginTest - TestCase Execution Failed: element not interactable
+  (Session info: MicrosoftEdge=149.0.4022.62)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [43da5eeffa56c6378b8ffb0190e3ac65, clickElement {id=f.7578371D745B1BE530BF95811D448D2E.d.9068C4E6E047E02DE3640B17422BA9DE.e.955}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 149.0.4022.62, fedcm:accounts: true, goog:processID: 2904, ms:edgeOptions: {debuggerAddress: localhost:57984}, msedge: {msedgedriverVersion: 149.0.4022.69 (6c7df6d8a61d..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.0.117:4444/ses..., se:cdpVersion: 149.0.4022.62, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: MicrosoftEdge on Windows 11 (43da5eeffa56c6378b8ffb0190e3ac65)] -> xpath: //a[normalize-space()='Login']]
+Session ID: 43da5eeffa56c6378b8ffb0190e3ac65
+20:24:32.561 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:24:42.626 [TestNG-tests-1] ERROR testCases.TC002_LoginTest - TestCase Execution Failed: element not interactable
+  (Session info: MicrosoftEdge=149.0.4022.62)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [43da5eeffa56c6378b8ffb0190e3ac65, clickElement {id=f.7578371D745B1BE530BF95811D448D2E.d.9068C4E6E047E02DE3640B17422BA9DE.e.955}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 149.0.4022.62, fedcm:accounts: true, goog:processID: 2904, ms:edgeOptions: {debuggerAddress: localhost:57984}, msedge: {msedgedriverVersion: 149.0.4022.69 (6c7df6d8a61d..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.0.117:4444/ses..., se:cdpVersion: 149.0.4022.62, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: MicrosoftEdge on Windows 11 (43da5eeffa56c6378b8ffb0190e3ac65)] -> xpath: //a[normalize-space()='Login']]
+Session ID: 43da5eeffa56c6378b8ffb0190e3ac65
+20:24:42.626 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:25:54.339 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\crossbrowsertesting.xml"
+20:25:54.729 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\crossbrowsertesting.xml
+
+20:25:59.099 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+20:25:59.100 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+20:25:59.138 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+20:25:59.138 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+20:25:59.411 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+20:25:59.516 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+20:26:09.631 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistrationTest - Test execution failed
+org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: MicrosoftEdge=149.0.4022.62)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [024a1ed58a2720e30c651fafd3ca3a82, clickElement {id=f.C3A77208A54AA0FE62EC1993B94EA333.d.FE8FCBE847614E13ADB4F42F2F9EE205.e.953}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 149.0.4022.62, fedcm:accounts: true, goog:processID: 10600, ms:edgeOptions: {debuggerAddress: localhost:51734}, msedge: {msedgedriverVersion: 149.0.4022.69 (6c7df6d8a61d..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51734/devtoo..., se:cdpVersion: 149.0.4022.62, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (024a1ed58a2720e30c651fafd3ca3a82)] -> xpath: //a[normalize-space()='Register']]
+Session ID: 024a1ed58a2720e30c651fafd3ca3a82
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:224)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy31.click(Unknown Source)
+	at pageObjects.HomePage.clickRegister(HomePage.java:22)
+	at testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+20:26:09.656 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+20:26:19.694 [TestNG-tests-1] ERROR testCases.TC001_AccountRegistrationTest - Test execution failed
+org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: MicrosoftEdge=149.0.4022.62)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [024a1ed58a2720e30c651fafd3ca3a82, clickElement {id=f.C3A77208A54AA0FE62EC1993B94EA333.d.FE8FCBE847614E13ADB4F42F2F9EE205.e.953}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 149.0.4022.62, fedcm:accounts: true, goog:processID: 10600, ms:edgeOptions: {debuggerAddress: localhost:51734}, msedge: {msedgedriverVersion: 149.0.4022.69 (6c7df6d8a61d..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51734/devtoo..., se:cdpVersion: 149.0.4022.62, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (024a1ed58a2720e30c651fafd3ca3a82)] -> xpath: //a[normalize-space()='Register']]
+Session ID: 024a1ed58a2720e30c651fafd3ca3a82
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:224)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy31.click(Unknown Source)
+	at pageObjects.HomePage.clickRegister(HomePage.java:22)
+	at testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+20:26:19.694 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+20:26:23.882 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:26:23.883 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:26:23.887 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:26:23.888 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:26:24.167 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:26:24.317 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:27:24.776 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\crossbrowsertesting.xml"
+20:27:25.134 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\crossbrowsertesting.xml
+
+20:27:29.504 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:27:29.504 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:27:29.540 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:27:29.540 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:27:29.882 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:27:30.075 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:27:40.185 [TestNG-tests-2] ERROR testCases.TC002_LoginTest - TestCase Execution Failed: element not interactable
+  (Session info: chrome=149.0.7827.114)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f6d2a569746ffb0ba7482fe3f80fee7d, clickElement {id=f.DC89A5983B7CCA4F43452008B8497C31.d.F78377C5E91772F16A070508D351DC6B.e.56}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.114, chrome: {chromedriverVersion: 149.0.7827.115 (daf70f9ddee..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57014}, goog:processID: 25444, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57014/devtoo..., se:cdpVersion: 149.0.7827.114, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f6d2a569746ffb0ba7482fe3f80fee7d)] -> xpath: //a[normalize-space()='Login']]
+Session ID: f6d2a569746ffb0ba7482fe3f80fee7d
+20:27:40.189 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:27:50.261 [TestNG-tests-1] ERROR testCases.TC002_LoginTest - TestCase Execution Failed: element not interactable
+  (Session info: chrome=149.0.7827.114)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f6d2a569746ffb0ba7482fe3f80fee7d, clickElement {id=f.DC89A5983B7CCA4F43452008B8497C31.d.F78377C5E91772F16A070508D351DC6B.e.56}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.114, chrome: {chromedriverVersion: 149.0.7827.115 (daf70f9ddee..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57014}, goog:processID: 25444, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57014/devtoo..., se:cdpVersion: 149.0.7827.114, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f6d2a569746ffb0ba7482fe3f80fee7d)] -> xpath: //a[normalize-space()='Login']]
+Session ID: f6d2a569746ffb0ba7482fe3f80fee7d
+20:27:50.262 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:29:08.436 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\crossbrowsertesting.xml"
+20:29:08.774 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\crossbrowsertesting.xml
+
+20:29:13.316 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:29:13.316 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:29:13.393 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:29:13.393 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:29:13.777 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:29:13.971 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:29:24.076 [TestNG-tests-1] ERROR testCases.TC002_LoginTest - TestCase Execution Failed: element not interactable
+  (Session info: chrome=149.0.7827.114)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4807be09d3260a1fc14747d65b1474e4, clickElement {id=f.02A2FE092F780CFDAC5424AA98F06DAA.d.CD7E4D31ACC6E3CE670CE7203809BAAB.e.48}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.114, chrome: {chromedriverVersion: 149.0.7827.115 (daf70f9ddee..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56806}, goog:processID: 22264, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56806/devtoo..., se:cdpVersion: 149.0.7827.114, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (4807be09d3260a1fc14747d65b1474e4)] -> xpath: //a[normalize-space()='Login']]
+Session ID: 4807be09d3260a1fc14747d65b1474e4
+20:29:24.080 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:29:34.101 [TestNG-tests-2] ERROR testCases.TC002_LoginTest - TestCase Execution Failed: element not interactable
+  (Session info: chrome=149.0.7827.114)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4807be09d3260a1fc14747d65b1474e4, clickElement {id=f.02A2FE092F780CFDAC5424AA98F06DAA.d.CD7E4D31ACC6E3CE670CE7203809BAAB.e.48}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.114, chrome: {chromedriverVersion: 149.0.7827.115 (daf70f9ddee..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56806}, goog:processID: 22264, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56806/devtoo..., se:cdpVersion: 149.0.7827.114, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (4807be09d3260a1fc14747d65b1474e4)] -> xpath: //a[normalize-space()='Login']]
+Session ID: 4807be09d3260a1fc14747d65b1474e4
+20:29:34.101 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:31:55.174 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+20:31:55.517 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\master.xml
+
+20:31:59.056 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:31:59.095 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:31:59.264 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:31:59.590 [main] INFO  testCases.TC002_LoginTest - Providing login details
+20:32:01.295 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+20:32:01.944 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:32:22.063 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\crossbrowsertesting.xml"
+20:32:22.430 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\crossbrowsertesting.xml
+
+20:32:26.189 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:32:26.213 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:32:26.388 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:32:26.725 [main] INFO  testCases.TC002_LoginTest - Providing login details
+20:32:28.472 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+20:32:28.951 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:32:32.185 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:32:32.187 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:32:32.446 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:32:32.765 [main] INFO  testCases.TC002_LoginTest - Providing login details
+20:32:34.198 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+20:32:34.693 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:34:00.806 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+20:34:01.196 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\master.xml
+
+20:34:04.817 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:34:04.844 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:34:05.161 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:34:05.702 [main] INFO  testCases.TC002_LoginTest - Providing login details
+20:34:07.796 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+20:34:08.422 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:34:23.978 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\crossbrowsertesting.xml"
+20:34:24.337 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\crossbrowsertesting.xml
+
+20:34:28.360 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:34:28.405 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:34:28.734 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:34:29.185 [main] INFO  testCases.TC002_LoginTest - Providing login details
+20:34:30.744 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+20:34:31.281 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:34:35.002 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:34:35.003 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:34:35.267 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:34:35.631 [main] INFO  testCases.TC002_LoginTest - Providing login details
+20:34:37.581 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+20:34:37.995 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:35:14.247 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\crossbrowsertesting.xml"
+20:35:14.607 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\crossbrowsertesting.xml
+
+20:35:20.234 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:35:20.234 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:35:20.254 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:35:20.254 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:35:20.790 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:35:20.965 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:35:31.067 [TestNG-tests-1] ERROR testCases.TC002_LoginTest - TestCase Execution Failed: element not interactable
+  (Session info: chrome=149.0.7827.114)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [da7eb44346157b27dae222f228235314, clickElement {id=f.43B1A2774CAF70AFD74FBC1BFA4F5417.d.3615DBD80111DCBF2E84B67D0EF55949.e.80}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.114, chrome: {chromedriverVersion: 149.0.7827.115 (daf70f9ddee..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60067}, goog:processID: 10544, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.0.117:4444/ses..., se:cdpVersion: 149.0.7827.114, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on Windows 11 (da7eb44346157b27dae222f228235314)] -> xpath: //a[normalize-space()='Login']]
+Session ID: da7eb44346157b27dae222f228235314
+20:35:31.071 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:35:41.134 [TestNG-tests-2] ERROR testCases.TC002_LoginTest - TestCase Execution Failed: element not interactable
+  (Session info: chrome=149.0.7827.114)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [da7eb44346157b27dae222f228235314, clickElement {id=f.43B1A2774CAF70AFD74FBC1BFA4F5417.d.3615DBD80111DCBF2E84B67D0EF55949.e.80}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.114, chrome: {chromedriverVersion: 149.0.7827.115 (daf70f9ddee..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60067}, goog:processID: 10544, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.0.117:4444/ses..., se:cdpVersion: 149.0.7827.114, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on Windows 11 (da7eb44346157b27dae222f228235314)] -> xpath: //a[normalize-space()='Login']]
+Session ID: da7eb44346157b27dae222f228235314
+20:35:41.135 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:36:41.880 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\crossbrowsertesting.xml"
+20:36:42.226 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\crossbrowsertesting.xml
+
+20:36:46.692 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:36:46.692 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:36:46.717 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:36:46.717 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:36:46.966 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:36:47.039 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:36:57.107 [TestNG-tests-2] ERROR testCases.TC002_LoginTest - TestCase Execution Failed: element not interactable
+  (Session info: MicrosoftEdge=149.0.4022.62)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [975fb4b72d083c55dff8e85e1f94f028, clickElement {id=f.8EDA7E4CAC3B96C9A19DD8A0E9516D82.d.7182885A4A187636331DE8C24FFAC1DB.e.951}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 149.0.4022.62, fedcm:accounts: true, goog:processID: 6768, ms:edgeOptions: {debuggerAddress: localhost:52955}, msedge: {msedgedriverVersion: 149.0.4022.69 (6c7df6d8a61d..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52955/devtoo..., se:cdpVersion: 149.0.4022.62, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (975fb4b72d083c55dff8e85e1f94f028)] -> xpath: //a[normalize-space()='Login']]
+Session ID: 975fb4b72d083c55dff8e85e1f94f028
+20:36:57.111 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:37:07.133 [TestNG-tests-1] ERROR testCases.TC002_LoginTest - TestCase Execution Failed: element not interactable
+  (Session info: MicrosoftEdge=149.0.4022.62)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [975fb4b72d083c55dff8e85e1f94f028, clickElement {id=f.8EDA7E4CAC3B96C9A19DD8A0E9516D82.d.7182885A4A187636331DE8C24FFAC1DB.e.951}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 149.0.4022.62, fedcm:accounts: true, goog:processID: 6768, ms:edgeOptions: {debuggerAddress: localhost:52955}, msedge: {msedgedriverVersion: 149.0.4022.69 (6c7df6d8a61d..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52955/devtoo..., se:cdpVersion: 149.0.4022.62, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (975fb4b72d083c55dff8e85e1f94f028)] -> xpath: //a[normalize-space()='Login']]
+Session ID: 975fb4b72d083c55dff8e85e1f94f028
+20:37:07.135 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:37:59.025 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\crossbrowsertesting.xml"
+20:37:59.309 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\crossbrowsertesting.xml
+
+20:38:02.391 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:38:02.409 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:38:02.527 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:38:02.963 [main] INFO  testCases.TC002_LoginTest - Providing login details
+20:38:04.663 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+20:38:05.175 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:38:07.934 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:38:07.935 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:38:08.091 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:38:08.440 [main] INFO  testCases.TC002_LoginTest - Providing login details
+20:38:09.998 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+20:38:10.497 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:39:10.505 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\crossbrowsertesting.xml"
+20:39:10.783 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\crossbrowsertesting.xml
+
+20:39:19.581 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:39:19.581 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:39:19.610 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:39:19.610 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+20:39:19.772 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:39:19.833 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking Login Link
+20:39:29.933 [TestNG-tests-2] ERROR testCases.TC002_LoginTest - TestCase Execution Failed: element not interactable
+  (Session info: MicrosoftEdge=149.0.4022.62)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [7433cf55a05b8c5fc5529662be5ab0a5, clickElement {id=f.4A8EA4009BC8F6ABEA6A7812CB8648CD.d.0101372707ACF5ED0945032C141CBFAA.e.865}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 149.0.4022.62, fedcm:accounts: true, goog:processID: 4772, ms:edgeOptions: {debuggerAddress: localhost:65502}, msedge: {msedgedriverVersion: 149.0.4022.69 (6c7df6d8a61d..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65502/devtoo..., se:cdpVersion: 149.0.4022.62, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (7433cf55a05b8c5fc5529662be5ab0a5)] -> xpath: //a[normalize-space()='Login']]
+Session ID: 7433cf55a05b8c5fc5529662be5ab0a5
+20:39:29.938 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+20:39:39.981 [TestNG-tests-1] ERROR testCases.TC002_LoginTest - TestCase Execution Failed: element not interactable
+  (Session info: MicrosoftEdge=149.0.4022.62)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [7433cf55a05b8c5fc5529662be5ab0a5, clickElement {id=f.4A8EA4009BC8F6ABEA6A7812CB8648CD.d.0101372707ACF5ED0945032C141CBFAA.e.865}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 149.0.4022.62, fedcm:accounts: true, goog:processID: 4772, ms:edgeOptions: {debuggerAddress: localhost:65502}, msedge: {msedgedriverVersion: 149.0.4022.69 (6c7df6d8a61d..., userDataDir: C:\Users\GAUTAM\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65502/devtoo..., se:cdpVersion: 149.0.4022.62, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (7433cf55a05b8c5fc5529662be5ab0a5)] -> xpath: //a[normalize-space()='Login']]
+Session ID: 7433cf55a05b8c5fc5529662be5ab0a5
+20:39:39.981 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+21:15:04.131 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+21:15:04.401 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\master.xml
+
+21:15:08.155 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+21:15:08.174 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+21:15:08.322 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+21:15:10.071 [main] INFO  testCases.TC002_LoginTest - Providing login details
+21:15:13.723 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+21:15:14.185 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+21:15:50.011 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grouping.xml"
+21:15:50.309 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grouping.xml
+
+21:15:53.125 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Starting TC001_AccountRegistrationTest  *****
+21:15:53.147 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link
+21:15:53.272 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+21:15:53.714 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+21:15:55.854 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+21:15:55.907 [main] INFO  testCases.TC001_AccountRegistrationTest - *****  Ending TC001_AccountRegistrationTest  *****
+21:15:57.933 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+21:15:57.934 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+21:15:58.057 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+21:15:58.330 [main] INFO  testCases.TC002_LoginTest - Providing login details
+21:15:59.630 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+21:16:00.062 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+21:16:21.686 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\crossbrowsertesting.xml"
+21:16:21.965 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\crossbrowsertesting.xml
+
+21:16:25.240 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+21:16:25.276 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+21:16:25.441 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking Login Link
+21:16:25.677 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+21:16:25.677 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+21:16:25.806 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking Login Link
+21:16:25.806 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Providing login details
+21:16:26.150 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Providing login details
+21:16:28.012 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - TestCase Passed
+21:16:28.512 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - TestCase Passed
+21:16:28.566 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+21:16:29.044 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+18:23:46.666 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grid-docker.xml"
+18:23:47.056 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grid-docker.xml
+
+18:25:01.369 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grid-docker.xml"
+18:25:01.652 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grid-docker.xml
+
+18:25:09.865 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+18:25:09.934 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+18:25:10.100 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+18:25:10.564 [main] INFO  testCases.TC002_LoginTest - Providing login details
+18:25:12.778 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+18:25:13.392 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+18:26:56.918 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grid-docker.xml"
+18:27:18.368 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grid-docker.xml"
+18:27:18.662 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grid-docker.xml
+
+18:27:23.841 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+18:27:23.859 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+18:27:24.126 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+18:27:24.630 [main] INFO  testCases.TC002_LoginTest - Providing login details
+18:27:26.115 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+18:27:26.568 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+18:27:31.098 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+18:27:31.098 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+18:27:31.374 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+18:27:31.839 [main] INFO  testCases.TC002_LoginTest - Providing login details
+18:27:33.831 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+18:27:34.506 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+18:30:02.964 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grid-docker.xml"
+18:30:03.253 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grid-docker.xml
+
+14:58:26.033 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grid-docker.xml"
+14:58:26.379 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grid-docker.xml
+
+14:58:35.532 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+14:58:35.564 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+14:58:35.867 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+14:58:36.391 [main] INFO  testCases.TC002_LoginTest - Providing login details
+14:58:38.672 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+14:58:39.216 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+15:01:02.534 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grid-docker.xml"
+15:01:02.820 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grid-docker.xml
+
+15:01:09.003 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+15:01:09.027 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+15:01:09.306 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+15:01:10.152 [main] INFO  testCases.TC002_LoginTest - Providing login details
+15:01:12.567 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+15:01:13.219 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+15:04:06.653 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grid-docker.xml"
+15:04:07.339 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grid-docker.xml
+
+15:04:13.023 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+15:04:13.073 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+15:04:13.467 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking Login Link
+15:04:14.096 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Providing login details
+15:04:15.559 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - TestCase Passed
+15:04:16.042 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+15:12:05.598 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grid-docker.xml"
+15:12:06.092 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grid-docker.xml
+
+15:12:12.600 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+15:12:12.616 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+15:12:12.930 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking Login Link
+15:12:13.496 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Providing login details
+15:12:15.464 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - TestCase Passed
+15:12:15.979 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+15:14:00.260 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grid-docker.xml"
+15:14:01.031 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grid-docker.xml
+
+15:14:07.561 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+15:14:07.602 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+15:14:07.875 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking Login Link
+15:14:08.434 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Providing login details
+15:14:10.277 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - TestCase Passed
+15:14:10.727 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+15:16:22.636 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+15:16:22.637 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+15:16:22.909 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking Login Link
+15:16:23.677 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Providing login details
+15:16:26.104 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - TestCase Passed
+15:16:26.642 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+15:16:54.245 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grid-docker.xml"
+15:16:54.716 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grid-docker.xml
+
+15:16:58.101 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+15:16:58.125 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+15:16:58.325 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking Login Link
+15:16:58.736 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Providing login details
+15:17:00.491 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - TestCase Passed
+15:17:01.107 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+15:17:01.769 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+15:17:01.770 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+15:17:02.077 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Clicking Login Link
+15:17:02.910 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - Providing login details
+15:17:04.835 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - TestCase Passed
+15:17:05.369 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+15:42:29.730 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\grid-docker.xml"
+15:42:30.084 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\grid-docker.xml
+
+15:42:36.186 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+15:42:36.231 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+15:42:36.516 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Clicking Login Link
+15:42:36.975 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - Providing login details
+15:42:38.763 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - TestCase Passed
+15:42:39.336 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+16:24:49.844 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+16:24:50.141 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  K:\HybridFramework\OpenCart\master.xml
+
+16:24:54.363 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+16:24:54.388 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+16:24:54.532 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+16:24:54.835 [main] INFO  testCases.TC002_LoginTest - Providing login details
+16:24:56.550 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+16:24:57.012 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+16:36:04.841 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+16:36:08.303 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+16:36:08.327 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+16:36:08.502 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+16:36:08.889 [main] INFO  testCases.TC002_LoginTest - Providing login details
+16:36:10.939 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+16:36:11.340 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+16:39:17.777 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+16:39:20.965 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+16:39:20.988 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+16:39:21.154 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+16:39:21.418 [main] INFO  testCases.TC002_LoginTest - Providing login details
+16:39:23.053 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+16:39:23.458 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+17:00:17.866 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+17:00:22.706 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+17:00:22.788 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+17:00:23.026 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+17:00:23.690 [main] INFO  testCases.TC002_LoginTest - Providing login details
+17:00:32.207 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+17:00:33.257 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+17:31:18.728 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+17:31:22.715 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+17:31:22.745 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+17:31:22.882 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+17:31:23.192 [main] INFO  testCases.TC002_LoginTest - Providing login details
+17:31:24.669 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+17:31:25.085 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
+17:33:06.474 [main] DEBUG org.testng.TestNG - suiteXmlPath: "K:\HybridFramework\OpenCart\master.xml"
+17:33:09.562 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+17:33:09.586 [main] INFO  testCases.TC002_LoginTest - Clicking My Accunt
+17:33:09.714 [main] INFO  testCases.TC002_LoginTest - Clicking Login Link
+17:33:10.044 [main] INFO  testCases.TC002_LoginTest - Providing login details
+17:33:11.848 [main] INFO  testCases.TC002_LoginTest - TestCase Passed
+17:33:12.265 [main] INFO  testCases.TC002_LoginTest - *** Ending TC002_LoginTest ***
